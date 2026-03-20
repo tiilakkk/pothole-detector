@@ -1,0 +1,49 @@
+.custom-cluster-icon {
+  background: transparent;
+}
+
+.cluster-marker {
+  width: 30px;
+  height: 30px;
+  background: rgba(79, 129, 245, 0.85); /* Accent color */
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 0 15px rgba(79, 129, 245, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.leaflet-control-zoom {
+  border: 1px solid var(--border) !important;
+  background: var(--bg-card) !important;
+  border-radius: var(--radius-sm) !important;
+  overflow: hidden;
+}
+
+.leaflet-control-zoom-in,
+.leaflet-control-zoom-out {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border) !important;
+}
+
+.leaflet-control-zoom-in:hover,
+.leaflet-control-zoom-out:hover {
+  background-color: var(--bg-card-hover) !important;
+  color: var(--accent) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(10, 14, 26, 0.7) !important;
+  color: var(--text-muted) !important;
+  backdrop-filter: blur(4px);
+  border-top-left-radius: var(--radius-sm);
+}
+.leaflet-control-attribution a {
+  color: var(--accent) !important;
+}
